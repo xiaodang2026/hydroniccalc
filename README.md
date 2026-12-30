@@ -17,3 +17,10 @@ Russian Edition (Русская версия): **https://hydroniccalc.com/ru/**
 - [Giacomini & HERZ M28x1.5 to M30x1.5 Actuator Guide](https://hydroniccalc.com/giacomini-herz-m28-actuator-guide/)
 - [Valtec, STOUT & REHAU M30x1.5 Actuator Guide](https://hydroniccalc.com/valtec-stout-rehau-actuator-guide/)
 - [Uponor Vario S vs Vario Plus Actuator Compatibility](https://hydroniccalc.com/uponor-vario-actuator-compatibility/)
+### North America HVAC Controls & Sizing Suite (`/hvac/` · English)
+
+- **[HVAC Controls & Sizing Hub](https://hydroniccalc.com/hvac/)** — Dedicated low-voltage control and heat pump sizing tools
+- **[24V Thermostat Wiring Decoder & C-Wire Checker](https://hydroniccalc.com/hvac/thermostat-wiring-checker/)** — Decode R/Rc/Rh/C/W/Y/G/O/B wire colors and check Nest, Ecobee & Honeywell C-Wire compatibility
+- **[Nest & Ecobee 2-Wire Boiler & Dual-Transformer Guide](https://hydroniccalc.com/hvac/2-wire-boiler-smart-thermostat-guide/)** — Interactive `Rh/Rc/W/C` wiring maps for 2-wire boilers, Taco zone panels, and boiler + AC setups
+- **[Mini-Split & Heat Pump BTU Sizing Calculator](https://hydroniccalc.com/hvac/mini-split-btu-calculator/)** — US Imperial (sq ft / BTU / Tons) & Metric (m² / kW) sizing with built-in 300–3,000 sq ft chart
+- **[HVAC Duct Size & CFM Calculator](https://hydroniccalc.com/hvac/duct-size-cfm-calculator/)** — Equal Friction & Velocity sizing for round and Huebscher rectangular ducts (100–2,400 CFM chart)
