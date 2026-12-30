@@ -24,3 +24,13 @@ Russian Edition (Русская версия): **https://hydroniccalc.com/ru/**
 - **[Nest & Ecobee 2-Wire Boiler & Dual-Transformer Guide](https://hydroniccalc.com/hvac/2-wire-boiler-smart-thermostat-guide/)** — Interactive `Rh/Rc/W/C` wiring maps for 2-wire boilers, Taco zone panels, and boiler + AC setups
 - **[Mini-Split & Heat Pump BTU Sizing Calculator](https://hydroniccalc.com/hvac/mini-split-btu-calculator/)** — US Imperial (sq ft / BTU / Tons) & Metric (m² / kW) sizing with built-in 300–3,000 sq ft chart
 - **[HVAC Duct Size & CFM Calculator](https://hydroniccalc.com/hvac/duct-size-cfm-calculator/)** — Equal Friction & Velocity sizing for round and Huebscher rectangular ducts (100–2,400 CFM chart)
+### Piping, Threads & Valve Engineering Reference (`/pipe/` · English)
+
+- **[Pipe & Valve Engineering Hub](https://hydroniccalc.com/pipe/)** — Evergreen ISO, ASME & IEC piping utilities
+- **[BSP vs NPT vs Metric Pipe Thread Size Chart](https://hydroniccalc.com/pipe/bsp-npt-thread-chart/)** — Caliper OD identifier (1/8"–4") + M22/M28/M30 & 14 TPI cross-thread alerts
+- **[DN to NPS Pipe Size & Sch 40/80 Chart](https://hydroniccalc.com/pipe/dn-nps-pipe-size-chart/)** — ASME B36.10M / ISO 6708 bores, water volume, velocity & pipe weight
+- **[Valve Kv to Cv Converter & ΔP Calculator](https://hydroniccalc.com/pipe/valve-kv-cv-calculator/)** — IEC 60534 / ISA-75.01 Kv ↔ Cv conversion, sizing & authority check
+
+### Free Embeddable Widgets (`/embed/`)
+
+- **[Free HVAC & Pipe Calculator Widgets](https://hydroniccalc.com/embed/)** — Zero-ad, cookie-free lightweight iframe calculators for WordPress, Webflow & blogs
